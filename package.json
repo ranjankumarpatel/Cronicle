@@ -31,7 +31,7 @@
 		"bcrypt-node": "0.1.0",
 		"chart.js": "2.9.4",
 		"font-awesome": "4.7.0",
-		"glob": "5.0.15",
+		"glob": "13.0.6",
 		"jquery": "3.5.0",
 		"jstimezonedetect": "1.0.6",
 		"mdi": "1.9.33",
